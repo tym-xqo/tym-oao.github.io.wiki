@@ -26,7 +26,9 @@ For Postgres monitoring and certain other metrics, it is necessary to install th
 - Uptime checks are based on network access, not great for resources that don't expose services
 - GKE metric policies are tied to containers within pods. While this is sensible (we shouldn't care if a pod goes down as long as its RC can bring up a new one quickly enough), it doesn't seem to allow for alerting in case an RC goes down (the container resource simply stops being monitored).
 
-## Set up doing prototyping
+## Set up during prototyping
+
+These are all working now:
 
 - Uptime checks (TCP connection on port 5433) for warehouse and data mart Postgres instances every 1 minute
 - Alerting policies for CPU metric absent > 5 minutes for warehouse, data mart, and api-postgres
