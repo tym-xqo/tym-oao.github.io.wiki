@@ -16,8 +16,7 @@ For Postgres monitoring and certain other metrics, it is necessary to install th
 
 - Basic usage is straightforward and, as noted, automatic
 - Setup for PostgreSQL requires monitor agent, but that's easy as well
-- Agent plugin for Postgres returns decent set of metrics
-- out of the box, and we can also add arbitrary custom queries for anything else
+- Agent plugin for Postgres returns decent set of metrics out of the box, and we can also add arbitrary custom queries for anything else
 - Wide variety of integrated notification mechanisms, including Slack
 
 ## Difficulties/Issues/Drawbacks
