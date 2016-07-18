@@ -4,7 +4,7 @@
 
 Basic Stackdriver monitoring comes pretty much out of the box with Google Cloud Platform. I had to enable the monitoring API for our project, which is easy enough to do [in the console](https://console.cloud.google.com/apis/api/cloudmonitoring/overview?project=lexical-cider-93918). For GKE metrics, monitoring also has to be enabled for each Kubernetes cluster, but this is the default behavior on cluster creation. Google Cloud Monitoring is free for now, while in beta. Eventual pricing when it reaches full release is not available.
 
-Besides to GCP resources, we could also use GCM to monitor AWS installations, should we ever want to place anything there. Support for other cloud providers is not available.
+Besides GCP resources, we could also use GCM to monitor AWS installations, should we ever want to place anything there. Support for other cloud providers is not available.
 
 For Postgres monitoring and certain other metrics, it is necessary to install the monitoring agent. For purposes of this investigation, I used `kubernetes run` to deploy a generic Debian container, and installed interactively in a shell. For production use, we'll want a Dockerfile
 
